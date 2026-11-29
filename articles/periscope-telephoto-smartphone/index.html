@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="google-site-verification" content="N0MdC7l9ra_Mr8z7GULf4NwQdhKX47hE5YBFVFnXuj8" />
+  <title>ペリスコープ望遠カメラのしくみ｜スマホが薄くても望遠できる理由 ｜ Corporation NW</title>
+  <meta name="description" content="スマホの望遠カメラがなぜ薄い本体に収まるのかを、プリズムで光路を90°曲げるペリスコープ構造から解説。光学ズームとの違い、迷光・ゴースト対策も整理します。">
+  <link rel="canonical" href="https://cnw2026.com/articles/periscope-telephoto-smartphone/">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="ペリスコープ望遠カメラのしくみ｜スマホが薄くても望遠できる理由 ｜ Corporation NW">
+  <meta property="og:description" content="スマホの望遠カメラがなぜ薄い本体に収まるのかを、プリズムで光路を90°曲げるペリスコープ構造から解説。光学ズームとの違い、迷光・ゴースト対策も整理します。">
+  <meta property="og:url" content="https://cnw2026.com/articles/periscope-telephoto-smartphone/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#06070b">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&amp;family=Shippori+Mincho:wght@400;500;600&amp;family=Zen+Kaku+Gothic+New:wght@400;500;700&amp;display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/article.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ペリスコープ望遠カメラのしくみ｜スマホが薄くても望遠できる理由", "description": "スマホの望遠カメラがなぜ薄い本体に収まるのかを、プリズムで光路を90°曲げるペリスコープ構造から解説。光学ズームとの違い、迷光・ゴースト対策も整理します。", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "inLanguage": "ja", "mainEntityOfPage": "https://cnw2026.com/articles/periscope-telephoto-smartphone/", "author": {"@type": "Organization", "name": "Corporation NW 編集部"}, "publisher": {"@type": "Organization", "name": "有限会社シン・ワールド（Corporation NW）", "url": "https://cnw2026.com/"}, "image": ["https://cnw2026.com/articles/images/periscope-telephoto-smartphone-comparison.jpg", "https://cnw2026.com/articles/images/periscope-telephoto-smartphone-mechanism.jpg", "https://cnw2026.com/articles/images/periscope-telephoto-smartphone-stray-light.jpg"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ペリスコープ構造とは何ですか。", "acceptedAnswer": {"@type": "Answer", "text": "プリズムやミラーで光の向きを90°曲げ、レンズを本体の厚み方向ではなく縦横の向きに並べる構造です。望遠に必要な光路の長さを、薄い本体の中で確保できます。"}}, {"@type": "Question", "name": "ペリスコープなら必ず光学ズームができますか。", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ペリスコープは光路を折り曲げる構造の名前で、ズームできるかは曲げたあとのレンズを動かす機構があるかで決まります。ソニーのXperia 1 IVは、ペリスコープレンズで85-125mmの光学ズームを案内しています。"}}, {"@type": "Question", "name": "ペリスコープで迷光が問題になるのはなぜですか。", "acceptedAnswer": {"@type": "Answer", "text": "Corephotonicsの特許によると、小さくなりがちなプリズムでは視野内の光線がすべて入るとは限らず、外れた光が迷光としてレンズに入りうるためです。"}}, {"@type": "Question", "name": "迷光にはどんな対策がありますか。", "acceptedAnswer": {"@type": "Answer", "text": "特許文献では、プリズムとレンズの間に遮光部材を置く方法や、プリズム内部に絞りのマスクを設けて迷光を吸収する方法が示されています。"}}]}</script>
+<script src="/js/analytics.js" defer></script>
+</head>
+<body class="a-page">
+<a class="skip-link" href="#main">本文へ移動</a>
+<header class="a-header">
+  <div class="a-header__inner">
+    <a class="logo" href="/">
+      <span class="logo__en">Corporation NW</span>
+      <span class="logo__ja">有限会社シン・ワールド</span>
+    </a>
+    <nav class="a-header__nav" aria-label="メインメニュー">
+      <a class="a-hide-sp" href="/#products">製品・サービス</a>
+      <a class="a-hide-sp" href="/#business">事業</a>
+      <a href="/articles/">コラム</a>
+      <a class="a-header__cta" href="/#contact">お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="a-main">
+  <article class="a-article">
+    <div class="a-wrap">
+      
+      <nav class="a-crumbs" aria-label="パンくずリスト"><a href="/">ホーム</a><span aria-hidden="true">/</span><a href="/articles/">コラム</a></nav>
+      <header class="a-head">
+        <p class="a-meta"><span class="a-cat">技術解説</span><time datetime="2026-11-30">2026年11月30日</time></p>
+        <h1>ペリスコープ望遠カメラのしくみ｜スマホが薄くても望遠できる理由</h1>
+        <p class="a-lead">スマホの望遠カメラがなぜ薄い本体に収まるのかを、プリズムで光路を90°曲げるペリスコープ構造から解説。光学ズームとの違い、迷光・ゴースト対策も整理します。</p>
+      </header>
+      <nav class="a-toc" aria-label="目次"><p class="a-toc__title">目次</p><ol><li><a href="#s1">望遠レンズはなぜ長くなるのか</a></li><li><a href="#s2">ペリスコープ構造のしくみ</a></li><li><a href="#s3">光学ズームとの関係</a></li><li><a href="#s4">薄さの代わりに生じる制約</a></li><li><a href="#s5">迷光とゴースト、ペリスコープで対策が欠かせない理由</a></li><li><a href="#s6">まとめ</a></li></ol></nav>
+      <div class="a-body">
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>望遠カメラを積んだスマホが増えていますが、望遠レンズは長くて大きいイメージがあります。あんなに薄い本体に、どうやって入っているのでしょうか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>答えは、<mark>レンズを本体の厚み方向ではなく、横方向に寝かせて並べているから</mark>です。その仕掛けがペリスコープ（潜望鏡）構造で、プリズムやミラーで光の向きを途中で直角に曲げます。ここでは、しくみから光学ズームとの関係、そしてペリスコープ構造で迷光対策が欠かせなくなる理由まで順に見ていきます。</p></div>
+<h2 id="s1">望遠レンズはなぜ長くなるのか</h2>
+<figure class="a-figure"><img src="/articles/images/periscope-telephoto-smartphone-comparison.jpg" alt="望遠カメラの光路を、本体の厚み方向に並べた場合と、折り曲げて横に寝かせた場合で比べた模式図。左は厚みのある本体を縦に貫く光、右は薄い本体の中で直角に曲がって横へ進む光を描いている" loading="lazy" decoding="async"><figcaption>左：レンズを厚み方向に並べた場合、右：プリズムで光路を曲げて横に寝かせた場合の模式図</figcaption></figure>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>そもそも、望遠になるとなぜレンズが長くなるのですか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>レンズは、焦点距離の分だけ離れた位置にセンサーを置くと像がはっきり結ばれるように作られています。望遠は焦点距離が長いレンズのことなので、そのままでは「レンズからセンサーまで」の距離も長くなります。広角なら本体の厚みに収まっても、望遠では収まらなくなるわけです。</p></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>長さを縮める工夫はないのでしょうか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>あります。Appleの折り曲げ望遠カメラの特許では、望遠レンズ系の条件として、レンズ先端からセンサーまでの全長（TTL）が実効焦点距離より短くなる設計を挙げています。望遠タイプと呼ばれる構成は、レンズの並べ方を工夫して、焦点距離より短い全長に収める設計です。ただ、それでもスマホの厚みに収めるには限界があります。</p></div>
+<div class="box box--point"><p class="box__title">ここまでの要点</p><ul><li>望遠は焦点距離が長く、レンズとセンサーの距離も長くなりやすい</li><li>スマホは薄さが求められるので、厚み方向にまっすぐ並べると収まらない</li><li>そこで光の通り道そのものを折り曲げる発想が使われる</li></ul></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>なるほど、収まらないなら道のほうを曲げてしまうわけですね。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>そのとおりです。次の章で、その曲げ方を見ていきます。</p></div>
+<h2 id="s2">ペリスコープ構造のしくみ</h2>
+<figure class="a-figure"><img src="/articles/images/periscope-telephoto-smartphone-mechanism.jpg" alt="スマートフォン内部の断面を描いた模式図。背面から入った光がプリズムで直角に曲がり、横一列に並んだレンズを通って端のセンサーに届く様子" loading="lazy" decoding="async"><figcaption>背面から入った光がプリズムで曲がり、横に並んだレンズを通ってセンサーに届く模式図</figcaption></figure>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>ペリスコープ構造では、光はどう進むのですか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>背面の小さな窓から入った光が、最初にプリズムかミラーに当たります。ここで光は、レンズの光軸に対して90°の向きに曲げられます。曲がった先には、本体の長辺や短辺に沿ってレンズが横に並び、端にセンサーがあります。ウィキペディアのペリスコープレンズの項目も、スマホではズーム用のレンズを90°回転させ、奥行きではなく本体の縦か横の向きに並べると説明しています。</p></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>長さに余裕が出るということですね。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>はい。折り曲げた先の長さは、本体の厚みではなく、本体の縦横の寸法まで使えます。ただし、ほかの部品との取り合いがあるので、実際に使える長さは機種ごとに決まります。Appleの特許でも、光路を折り曲げることで小さな形状に収めやすくなると述べられています。</p></div>
+<div class="a-table"><table><thead><tr><th scope="col">構造</th><th scope="col">光の通り道</th><th scope="col">本体の厚みへの影響</th></tr></thead><tbody><tr><td>通常の望遠</td><td>背面から奥へ、まっすぐ</td><td>レンズの長さがそのまま厚みになる</td></tr><tr><td>ペリスコープ</td><td>プリズムで90°曲がり、横へ</td><td>レンズの長さを横方向に逃がせる</td></tr></tbody></table></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>曲げるだけで、画質には影響しないのでしょうか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span><mark>ペリスコープ構造の本質は、望遠に必要な光路の長さを、本体の厚みではなく縦横の寸法で確保することにあります。</mark>光を曲げること自体は、鏡やプリズムの反射なので像は保たれます。ただし、プリズムが加わることで、小さな部品の中で光がどう通り、どこで反射するかという新しい設計の課題が出てきます。これは後の章で扱います。</p></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>光路を曲げる方法は、ほかにもあるのでしょうか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>Appleの特許には、平行四辺形のプリズムの中で光を何度も折り返し、イメージセンサーへ送る例があります。この例では、薄型のプリズムによって高さ方向（Z方向）を抑えながら、望遠カメラに必要な長い有効焦点距離を保てるとされています。曲げる回数や形は設計によってさまざまです。</p></div>
+<h2 id="s3">光学ズームとの関係</h2>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>ペリスコープといえば「光学ズーム」と一緒に語られることが多い気がします。関係はあるのですか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span><mark>実は別の話です。</mark>ペリスコープは、光路を曲げて薄くおさめるための構造にすぎません。ズームできるかどうかは、曲がったあとの光軸上のレンズを動かす機構があるかで決まります。プリズムとレンズが固定されていれば、焦点距離は1つに決まった望遠になります。</p></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>動かすタイプの例はありますか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>ソニーのXperia 1 IVが代表例です。ソニーの公式ページは、ペリスコープレンズを搭載し、85-125mmの全域で光学ズームができると案内しています。画角の切り替えではなく、レンズを動かしてなめらかに焦点距離を変えるタイプです。なお、ソニーの公式ページには、高速イメージセンサー（120fps読み出し）と組み合わせた構成について、2022年5月11日現在のソニー調べという注記が付いています。</p></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>動かすレンズが増えると、その分大変そうです。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>そうですね。可動部が増えると、部品の精度や組み立て、衝撃への強さといった課題も増えます。そのため、<mark>機種によって固定焦点の望遠にするか、可変の光学ズームにするか</mark>が分かれています。</p></div>
+<div class="box box--warn"><p class="box__title">よくある誤解</p><ul><li>「ペリスコープ＝光学ズーム」ではありません。ペリスコープは光路を折り曲げる構造の名前で、焦点距離が固定の機種もあります</li><li>「光学ズーム」と書かれていても、すべての焦点距離で動かせるとは限りません。仕様の焦点距離の範囲を確認してください</li></ul></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>仕様書を見るときは、どこに注目すればよいですか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>換算焦点距離の数字と、それが固定か範囲かを見てください。換算の考え方や、何メートル先まで写るかは、<a href="/articles/telephoto-400mm-field-of-view/">望遠の換算焦点距離と距離の早見表</a>で詳しく解説しています。</p></div>
+<h2 id="s4">薄さの代わりに生じる制約</h2>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>折り曲げれば何でも解決、とはいかないのでしょうね。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>はい。スマホではプリズムも小さく作らざるをえません。Corephotonicsの特許は、折り曲げカメラのプリズムはサイズが小さくなることが多く、カメラの視野の全部の光線がプリズムに入って反射されるとは限らない、と指摘しています。</p></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>プリズムに入らなかった光は、どうなるのですか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>その特許では、プリズムの外側を通った光が迷光（本来の像を作らない余計な光）となって、プリズムからレンズに入りうる、と説明されています。<mark>薄くするためにプリズムを小さくすると、その小さなプリズムが迷光を生む原因になりえます。</mark></p></div>
+<div class="a-table"><table><thead><tr><th scope="col">設計上の課題</th><th scope="col">理由</th></tr></thead><tbody><tr><td>プリズムを大きくできない</td><td>本体の薄さに制約されるため</td></tr><tr><td>光線がプリズムを外れる</td><td>プリズムが小さいと、視野の一部の光が入らない</td></tr><tr><td>迷光がレンズに入る</td><td>外れた光がプリズムを経由してレンズに入りうる</td></tr></tbody></table></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>ここで、迷光の話につながるのですね。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>はい。次の章で、迷光とゴーストの関係を整理します。</p></div>
+<h2 id="s5">迷光とゴースト、ペリスコープで対策が欠かせない理由</h2>
+<figure class="a-figure"><img src="/articles/images/periscope-telephoto-smartphone-stray-light.jpg" alt="プリズムとレンズの列を描いた断面の模式図。主光線は水平にレンズを通り、青紫の迷光はプリズムの上部から斜めに入り、プリズムとレンズの間に置かれた遮光板で止まる" loading="lazy" decoding="async"><figcaption>青紫の迷光が、プリズムとレンズの間に置かれた遮光板で止められる様子の模式図（実際の主光線はプリズムで曲がるが、ここでは迷光の止まり方を見せるため、曲がりを省いて水平に描いている）</figcaption></figure>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>迷光は、写真にどんな影響を出すのですか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>迷光がセンサーまで届くと、画面にぼんやりした光の帯（フレア）や、光源に似た形の像（ゴースト）として写ります。仕組みの詳細は<a href="/articles/ghost-flare-basics/">ゴースト・フレアの正体</a>にまとめています。ペリスコープでは、レンズの枚数に加えて、プリズムという反射面を持つ部品が光路に入るので、迷光の通り道が増えます。</p></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>対策としては、どんな方法があるのでしょうか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>特許文献から、2つの考え方が読み取れます。1つめは、迷光を物理的に遮ることです。Corephotonicsの特許の一例では、プリズムとレンズの間に遮光する部材を置く構成が示されています。2つめは、プリズムの内部に絞りのマスクを入れる方法です。Appleの特許は、このマスクが環境から入る迷光を遮り、吸収してフレアを減らすと説明しています。</p></div>
+<div class="a-table"><table><thead><tr><th scope="col">対策</th><th scope="col">考え方</th><th scope="col">出典</th></tr></thead><tbody><tr><td>プリズムとレンズの間に遮光部材</td><td>余計な光がレンズに入る前に止める</td><td>Corephotonicsの特許</td></tr><tr><td>プリズム内の絞りマスク</td><td>迷光を遮って吸収し、フレアを減らす</td><td>Appleの特許</td></tr></tbody></table></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>遮光や吸収は、材料の話にもなりそうですね。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>そのとおりです。光を遮る部分は、反射が少なく、吸収が確実な材料でなければ、新しい迷光の原因になってしまいます。反射を抑える膜については<a href="/articles/anti-reflection-coating-basics/">反射防止コーティングのしくみ</a>、光を遮るインキについては<a href="/articles/light-shielding-ink-basics/">遮光インキとは？</a>を参照してください。</p></div>
+<div class="box box--point"><p class="box__title">ペリスコープの迷光対策のポイント</p><ul><li>小さなプリズムの周辺から迷光が入りやすい</li><li>光路の途中に遮光部材やマスクを入れて、迷光を止める</li><li>遮光部材そのものの反射も抑える必要がある</li></ul></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>ペリスコープで迷光対策が重要になるのは、なぜでしょうか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>光路を曲げるために、プリズムという反射面を持つ部品が加わるからです。しかもプリズムは薄さのために小さくなりがちで、視野の光線がすべて入るとは限りません。外れた光が迷光としてレンズに入りうるため、ペリスコープでは遮光部材やマスクによる対策が設計の一部になります。この説明は特許の記述に基づくもので、個別の機種の評価ではありません。</p></div>
+<h2 id="s6">まとめ</h2>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>ここまでの内容を、あらためて振り返ってください。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>望遠は焦点距離が長く、まっすぐ並べるとスマホの厚みに収まりません。そこで、プリズムやミラーで光を90°曲げ、レンズを横に寝かせるのがペリスコープ構造です。ズームできるかどうかは別の話で、曲げたあとのレンズを動かす機構があるかで決まります。一方で、薄さのために小さくしたプリズムは迷光の入り口にもなり、遮光部材やマスクで光を止める工夫が欠かせません。<mark>ペリスコープは、光路を曲げて薄さを得る代わりに、迷光という新しい課題を持ち込む構造です。</mark></p></div>
+<div class="bubble bubble--left"><span class="bubble__who" aria-hidden="true">聞き手</span><p><span class="visually-hidden">聞き手：</span>最後に、NW の取り組みとも関係はありますか。</p></div>
+<div class="bubble bubble--right"><span class="bubble__who" aria-hidden="true">解説</span><p><span class="visually-hidden">解説：</span>NW では、ゴースト抑制のコーティング GLC を扱っています。望遠スマホを試してみたい方には、<a href="/mobile/">NW Mobile</a>で、提携先 APEX RENTALS のレンタルを紹介しています（提携先の紹介を含みます）。</p></div>
+      </div>
+      <section class="a-faq" aria-labelledby="faq-h"><h2 id="faq-h">よくある質問</h2><details><summary>ペリスコープ構造とは何ですか。</summary><p>プリズムやミラーで光の向きを90°曲げ、レンズを本体の厚み方向ではなく縦横の向きに並べる構造です。望遠に必要な光路の長さを、薄い本体の中で確保できます。</p></details><details><summary>ペリスコープなら必ず光学ズームができますか。</summary><p>いいえ。ペリスコープは光路を折り曲げる構造の名前で、ズームできるかは曲げたあとのレンズを動かす機構があるかで決まります。ソニーのXperia 1 IVは、ペリスコープレンズで85-125mmの光学ズームを案内しています。</p></details><details><summary>ペリスコープで迷光が問題になるのはなぜですか。</summary><p>Corephotonicsの特許によると、小さくなりがちなプリズムでは視野内の光線がすべて入るとは限らず、外れた光が迷光としてレンズに入りうるためです。</p></details><details><summary>迷光にはどんな対策がありますか。</summary><p>特許文献では、プリズムとレンズの間に遮光部材を置く方法や、プリズム内部に絞りのマスクを設けて迷光を吸収する方法が示されています。</p></details></section>
+      <section class="a-sources" aria-labelledby="src-h"><h2 id="src-h">出典・参考資料</h2><ol><li><a href="https://patents.google.com/patent/US11106018" target="_blank" rel="noopener">Folded camera prism design for preventing stray light (US11106018)</a></li><li><a href="https://patents.google.com/patent/US12216260" target="_blank" rel="noopener">Optical system including lenses and prism for telephoto cameras (US12216260)</a></li><li><a href="https://patents.google.com/patent/US10429614B2/en" target="_blank" rel="noopener">Folded telephoto camera lens system (US10429614B2)</a></li><li><a href="https://www.sony.jp/xperia/xperia/xperia1m4/camera.html" target="_blank" rel="noopener">Xperia 1 IV カメラ</a></li><li><a href="https://en.wikipedia.org/wiki/Periscope_lens" target="_blank" rel="noopener">Periscope lens</a></li></ol></section>
+      <p class="a-note">この記事は Corporation NW 編集部が、公開されている資料をもとに AI を使って作成し、出典を確認したうえで掲載しています。対話の登場人物は、説明のための設定です。</p>
+      <aside class="a-cta"><span class="eyebrow">Corporation NW</span><p class="a-cta__name">NW Mobile</p><p>望遠スマホのレンタルサービスです。</p><a class="btn btn--solid" href="/mobile/">NW Mobileを見る</a></aside>
+      <section class="a-more" aria-labelledby="more-h"><h2 id="more-h">ほかの記事</h2><ul class="a-cards"><li class="a-card"><a href="/articles/anti-reflection-coating-thin-film-design/"><span class="a-meta"><span class="a-cat">技術解説</span><time datetime="2026-11-27">2026年11月27日</time></span><span class="a-card__title">反射防止膜のしくみ｜薄膜干渉と膜厚・多層膜の設計</span><span class="a-card__desc">反射防止膜が反射を消す薄膜干渉のしくみと、膜厚・屈折率の決め方、多層膜、斜入射と偏光で設計が難しくなる理由を図で解説します。</span></a></li><li class="a-card"><a href="/articles/moth-eye-low-reflection/"><span class="a-meta"><span class="a-cat">技術解説</span><time datetime="2026-11-23">2026年11月23日</time></span><span class="a-card__title">モスアイ構造とは｜低反射の仕組みと多層膜コーティングとの違い</span><span class="a-card__desc">モスアイ構造が微細な突起で屈折率をなだらかにして反射を抑えるしくみを解説。多層膜コーティングとの違い、強度や汚れの弱点、使い分けの考え方までわかります。</span></a></li><li class="a-card"><a href="/articles/optical-density-explained/"><span class="a-meta"><span class="a-cat">技術解説</span><time datetime="2026-10-26">2026年10月26日</time></span><span class="a-card__title">光学濃度（OD）の読み方｜OD4は透過率0.01%、仕様書の注意点</span><span class="a-card__desc">光学濃度（OD）と透過率の関係を、OD1〜OD6の早見表で解説。OD4はどれだけ光を通さないのか、仕様書を読むときの波長・公差・測定限界の注意点もまとめます。</span></a></li></ul></section>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <span class="logo__en">Corporation NW</span>
+        <span>有限会社シン・ワールド</span>
+        <address lang="ja">〒231-0062 神奈川県横浜市中区桜木町2-2<br>港陽ビル THE CODE 横浜 4階</address>
+      </div>
+      <nav class="footer-nav" aria-label="フッターメニュー">
+        <div class="footer-nav__col">
+          <span class="footer-nav__label">COMPANY</span>
+          <a href="/#vision">ビジョン</a>
+          <a href="/#message">CEOメッセージ</a>
+          <a href="/#company">会社概要</a>
+          <a href="/#offices">拠点</a>
+        </div>
+        <div class="footer-nav__col">
+          <span class="footer-nav__label">PRODUCTS</span>
+          <a href="/#products">GLC</a>
+          <a href="/#products">HD6</a>
+          <a href="/articles/">コラム</a>
+        </div>
+        <div class="footer-nav__col">
+          <span class="footer-nav__label">BUSINESSES</span>
+          <a href="/mobile/">NW Mobile</a>
+          <a href="/agent/">NW agent</a>
+          <a href="/tonaritabi/">となり旅</a>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer__bottom">
+      <nav aria-label="サイト情報">
+        <a href="/#contact">お問い合わせ</a>
+        <a href="/privacy/">プライバシーポリシー</a>
+      </nav>
+      <small>© 2026 Corporation NW</small>
+    </div>
+  </div>
+</footer>
+<script src="/js/motion.js" defer></script>
+</body>
+</html>
