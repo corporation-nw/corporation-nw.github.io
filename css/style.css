@@ -584,3 +584,12 @@ html[lang="en"] .logo__en, html[lang="en"] .nav a, html[lang="en"] .nav__drop > 
   border: 1px solid rgba(159,176,255,.45); border-radius: 999px; font-size: 14px; line-height: 1.5; color: #dfe4ff; }
 .product__tool:hover { border-color: #c9d2ff; background: rgba(159,176,255,.08); color: #fff; }
 .product__tool svg { flex-shrink: 0; }
+
+/* FAQ */
+.faq { margin-top: 32px; border-top: 1px solid rgba(255,255,255,.14); }
+.faq__item { border-bottom: 1px solid rgba(255,255,255,.1); }
+.faq__item summary { cursor: pointer; list-style: none; position: relative; padding: 20px 36px 20px 0; font-size: 15px; line-height: 1.7; color: #fff; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after { content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%); font-family: var(--en); font-weight: 300; font-size: 22px; color: var(--accent); }
+.faq__item[open] summary::after { content: "−"; }
+.faq__item p { padding: 0 0 22px; font-size: 14px; line-height: 1.9; color: var(--muted); }
