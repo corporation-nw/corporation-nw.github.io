@@ -506,9 +506,15 @@ html[lang="en"] .logo__en, html[lang="en"] .nav a, html[lang="en"] .nav__drop > 
 }
 
 /* 事業カードの下に添える SNS の1行（カード自体がリンクなので、中には入れられない） */
-.biz-sns { margin-top: 20px; font-size: 13px; line-height: 2.1; color: var(--muted); }
-.biz-sns a { display: inline-block; white-space: nowrap; margin-left: 14px; color: var(--body); border-bottom: 1px solid var(--line); padding-bottom: 2px; }
-.biz-sns a:hover { color: #fff; border-color: currentColor; }
+.biz-sns { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 18px; }
+.biz-sns__title { font-size: 12px; letter-spacing: .12em; color: var(--muted); margin-bottom: 6px; }
+.biz-sns__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; }
+.biz-sns__list li { display: flex; align-items: baseline; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
+.biz-sns__name { flex: none; width: 9.5em; color: var(--body); }
+.biz-sns__links { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.biz-sns__links a { color: var(--body); border-bottom: 1px solid var(--line); padding-bottom: 1px; white-space: nowrap; }
+.biz-sns__links a:hover { color: #fff; border-color: currentColor; }
+@media (min-width: 900px) { .biz-sns__list { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 32px; } .biz-sns__name { width: 7.5em; } }
 
 /* ---------- 演出（浮き上がり・背景の文字） ---------- */
 /* JavaScript が動くときだけ隠す。動かない環境では、そのまま読める。 */
